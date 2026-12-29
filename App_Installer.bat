@@ -1,0 +1,1 @@
+reg delete "HKLM\SOFTWARE\Policies\Microsoft\Windows\AppInstaller" /v EnableAppInstaller /f
